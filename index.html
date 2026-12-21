@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Health Camp Management System — HealthCamp+</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header no-print">
+    <div class="header-inner">
+      <a class="brand" href="#home" data-route="home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <path d="M12 5v14M5 12h14"/>
+          </svg>
+        </span>
+        <span>HealthCamp+</span>
+      </a>
+      <nav class="site-nav" id="siteNav"></nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="flashBanner" class="hidden" role="alert"></div>
+    <div id="app"></div>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="footer-inner">
+      <p><strong>Smart Health Camp Management System</strong> — VTU 3rd Semester Mini Project</p>
+      <p class="muted">
+        Static Web Edition (HTML5 + CSS3 + JavaScript &bull; runs in browser / GitHub Pages with <code>localStorage</code>).
+        <button type="button" id="resetDemoBtn" class="btn-outline btn-sm" style="margin-left:8px;padding:3px 9px;font-size:0.78rem">Reset Demo Data</button>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Modal container for Token Slip / Health Report / Edit Camp / Add Record -->
+  <div id="modalRoot" class="modal-backdrop hidden" aria-hidden="true">
+    <div class="modal-box" id="modalBox"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
